@@ -1,0 +1,36 @@
+{
+  "id": "musica-de-divinity-original-sin-2",
+  "title": "Musica de Divinity Original Sin 2",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Eddie Knight",
+      "email": "me@eddieknight.com",
+      "url": "https://linktr.ee/descansocorto",
+      "discord": "eddieknight",
+      "flags": {}
+    }
+  ],
+  "flags": {
+    "canUpload": true
+  },
+  "packs": [
+    {
+      "name": "divinity-original-sin-2-music",
+      "label": "Divinity Original Sin 2 Music",
+      "path": "packs/divinity-original-sin-2-music",
+      "type": "Playlist",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
+  "description": ""
+}
